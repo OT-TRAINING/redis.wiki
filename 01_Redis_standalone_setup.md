@@ -17,6 +17,26 @@ In this module, we will understand the setup and flow of Redis standalone.
 4. Retrieve the intersection of the set of books and movies to find any common elements.
 
 
+# Task 3: Redis Caching for Web Applications
+
+**Objective:** This task focuses on using Redis as a caching mechanism for web applications.
+
+## Tasks:
+
+1. **Create a simple web application or script:** Develop a web application or script that generates a dynamic response, such as a list of top articles or product recommendations.
+
+2. **Implement Redis caching:** Use Redis as a caching mechanism to store the generated response. Set an appropriate expiration time, e.g., 10 minutes.
+
+3. **Cache retrieval and generation:** When a new request comes in, check if the cached response is available in Redis. If it exists, return the cached data; otherwise, generate a new response and cache it for subsequent requests.
+
+4. **Testing the caching mechanism:** Measure the response time for both cached and non-cached requests. Use timestamps or logs to track when cached data is used.
+
+5. **Data source update:** Modify the web application to update the data source (e.g., add a new article) and observe how the cache expires and updates automatically.
+
+6. **Reflection and Documentation:** Reflect on the benefits and challenges of using Redis for caching in a web application. Document your findings and insights.
+
+In this task, you will use Redis as a caching mechanism to enhance the performance and response time of a web application. You will gain practical experience in configuring caching, testing response times, and observing cache expiration and updates.
+
 ## Task 4: Redis Data Persistence and Backup Strategies
 
 **Objective:** This task explores data persistence in Redis and strategies for ensuring data durability and reliability.
