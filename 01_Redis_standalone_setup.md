@@ -44,7 +44,7 @@ In this module, we will understand the setup and flow of Redis standalone.
 1. Discuss different backup strategies for Redis data, including scheduled snapshots (RDB) and periodic AOF file backups.
 2. Develop an automatic backup plan for your Redis instance. Schedule automatic snapshots and AOF file backups at regular intervals.
 
-## At last :
+**At last:**
 
 1. Write a report summarizing Redis data persistence and backup strategies.
 2. Explain the importance of Redis data persistence mechanisms in ensuring data durability and the role of backup strategies in preventing data loss.
