@@ -83,7 +83,7 @@ bind 127.0.0.1 -::1 #Put your Private Ip here
 ```
 - Additionally you can add password
 ```bash
-requirepass YourPassword
+requirepass YourPassword # Replace YourPassword with actual; password
 ```
 - Save the changes and exit the text editor.
 - Restart the Redis service to apply the new configuration:
