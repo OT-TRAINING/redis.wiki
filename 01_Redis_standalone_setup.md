@@ -63,14 +63,15 @@ exit
 This script is suitable for Debian and Ubuntu-based & RHEL8 systems 
 
 **Now** Execute this script to successfully install redis 
-- chmod +x install_redis.sh  # To make script executable
-- ./install_redis.sh         # Execute the Script
-- then Choose system option o which you are running the script. eg- 1 for redhat, 2 for Ubuntu
-
+```bash
+$ chmod +x install_redis.sh  # To make script executable
+$ ./install_redis.sh         # Execute the Script
+# then Choose system option o which you are running the script. eg- 1 for redhat, 2 for Ubuntu
+```
 **Stage 2-** 
 - Open the Redis configuration file for port and ip configuration.
 ```bash
-sudo nano /etc/redis/redis.conf
+$ sudo nano /etc/redis/redis.conf
 ```
 - In the Redis configuration file, locate the line that specifies the port. By default, it's set to 6379. Change it to 6380:
 ```bash
@@ -91,7 +92,7 @@ sudo systemctl restart redis-server
 ```
 - Verify using 
 ```bash
-redis-cli -h YOUR_PRIVATE_IP -p 6380
+redis-cli -h YOUR_PRIVATE_IP -p 6380 -a YourPassword
 ```
 **Stage 3.-**
 - Create some keys inside the Redis and get the information about it.
@@ -101,26 +102,26 @@ redis-cli -h YOUR_PRIVATE_IP -p 6380 -a YourPassword #Replace YOUR_PRIVATE_IP wi
 ```
 - Now run below command
 ```bash
-SET mykey "Hello, Redis" #Use SET command to create keys
-OK                       # Output if success
+$ SET mykey "Hello, Redis" #Use SET command to create keys
+$ OK                       # Output if success
 ```
 Now Retrieve Information About Keys:
 ```bash
-EXISTS mykey             # To check if a key exists, use the EXISTS command
-(integer) 1              # Output
-TYPE mykey               # To get the type of a key (e.g., string, list, set), use the TYPE command
-string                   # Output
-GET mykey                # To get the value of a key, use the GET command
-"Hello, Redis"           # Output
-KEYS *                   # To get information about all keys matching a pattern, use the
-1) "mykey"
-2) "mykey2"              
+$ EXISTS mykey             # To check if a key exists, use the EXISTS command
+$ (integer) 1              # Output
+$ TYPE mykey               # To get the type of a key (e.g., string, list, set), use the TYPE command
+$ string                   # Output
+$ GET mykey                # To get the value of a key, use the GET command
+$ "Hello, Redis"           # Output
+$ KEYS *                   # To get information about all keys matching a pattern, use the
+$ 1) "mykey"
+$ 2) "mykey2"              
 ```
 **Stage 4-**
 Describing the state and info of Redis using `redis-cli.`
 
 ```bash
-INFO memory        # to get details about memory usage, you can use
-INFO replication   # To check replication information, you can use
-INFO stats         # To obtain statistics about the Redis server, use
+$ INFO memory        # to get details about memory usage, you can use
+$ INFO replication   # To check replication information, you can use
+$ INFO stats         # To obtain statistics about the Redis server, use
 ```
