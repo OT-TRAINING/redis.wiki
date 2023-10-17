@@ -21,7 +21,7 @@ In this module, we will understand the setup and flow of Redis standalone.
 
 **Objective:** This task explores data persistence in Redis and strategies for ensuring data durability and reliability.
 
-## Tasks:
+**Tasks:**
 
 **Snapshot Persistence (RDB):**
 
