@@ -32,7 +32,7 @@ sudo systemctl enable redis-server
 echo "Redis has been installed and configured."
 ```
 
-## Note:
+#Note:
 # This script is suitable for Debian and Ubuntu-based systems and provides a convenient means of setting up Redis for development or production purposes."
 
 **Now** Execute this script to successfully install redis 
