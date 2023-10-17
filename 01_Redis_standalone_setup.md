@@ -17,7 +17,7 @@ In this module, we will understand the setup and flow of Redis standalone.
 4. Retrieve the intersection of the set of books and movies to find any common elements.
 
 
-# Assignment 4: Redis Data Persistence and Backup Strategies
+# Task 4: Redis Data Persistence and Backup Strategies
 
 **Task: 04_Redis_Data_Persistence**
 
