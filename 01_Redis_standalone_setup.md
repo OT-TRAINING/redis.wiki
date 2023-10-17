@@ -6,7 +6,7 @@ In this module, we will understand the setup and flow of Redis standalone.
 - Also, try describing the state and info of redis using `redis-cli.`
 
 **Solution-** 
-Step 1.- create a shell script to install redis on the system
+**Step 1.-** create a shell script to install redis on the system
 ```shell
 #!/bin/bash
 
@@ -32,8 +32,8 @@ sudo systemctl enable redis-server
 echo "Redis has been installed and configured."
 ```
 
-#Note:
-# This script is suitable for Debian and Ubuntu-based systems and provides a convenient means of setting up Redis for development or production purposes."
+**Note:**
+This script is suitable for Debian and Ubuntu-based systems and provides a convenient means of setting up Redis for development or production purposes."
 
 **Now** Execute this script to successfully install redis 
 - chmod +x install_redis.sh  # To make script executable
