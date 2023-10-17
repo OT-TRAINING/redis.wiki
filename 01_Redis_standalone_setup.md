@@ -117,12 +117,8 @@ KEYS *                   # To get information about all keys matching a pattern,
 2) "mykey2"              
 ```
 **Stage 4-**
-Describing the state and info of redis using `redis-cli.`
-- INFO
-172.31.46.99:6380> INFO
+Describing the state and info of Redis using `redis-cli.`
 
-# Server
-To check replication information, you can use
 ```bash
 INFO memory        # to get details about memory usage, you can use
 INFO replication   # To check replication information, you can use
