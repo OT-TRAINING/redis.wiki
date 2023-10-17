@@ -5,7 +5,7 @@ In this module, we will understand the setup and flow of Redis standalone.
 - Create some keys inside the Redis and get the information about it.
 - Also, try describing the state and info of redis using `redis-cli.`
 
-## Assignment 2: Redis Data Structures and Operations
+## Task 2: Redis Data Structures and Operations
 
 **Objective:** This tasks focuses on Redis data structures and how to perform operations on them.
 
