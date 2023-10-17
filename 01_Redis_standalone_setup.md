@@ -116,7 +116,7 @@ KEYS *                   # To get information about all keys matching a pattern,
 1) "mykey"
 2) "mykey2"              
 ```
-**Stage3-**
+**Stage 4-**
 Describing the state and info of redis using `redis-cli.`
 - INFO
 172.31.46.99:6380> INFO
