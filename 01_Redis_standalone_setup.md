@@ -3,11 +3,11 @@ In this module, we will understand the setup and flow of Redis standalone.
 - Create a shell script to install Redis on the system.
 - The redis port should work on the 6380 port and be bound to private IP only.
 - Create some keys inside the Redis and get the information about it.
-- Also, try describing the state and info of redis using `redis-cli.`
+- Also, try describing the state and info of Redis using `redis-cli.`
 
 ## Task 2: Redis Data Structures and Operations
 
-**Objective:** This tasks focuses on Redis data structures and how to perform operations on them.
+**Objective:** This task focuses on Redis data structures and how to perform operations on them.
 
 **Tasks:**
 
@@ -17,11 +17,9 @@ In this module, we will understand the setup and flow of Redis standalone.
 4. Retrieve the intersection of the set of books and movies to find any common elements.
 
 
-# Task 4: Redis Data Persistence and Backup Strategies
+## Task 4: Redis Data Persistence and Backup Strategies
 
-**Task: 04_Redis_Data_Persistence**
-
-**Objective:** This assignment explores data persistence in Redis and strategies for ensuring data durability and reliability.
+**Objective:** This task explores data persistence in Redis and strategies for ensuring data durability and reliability.
 
 ## Tasks:
 
