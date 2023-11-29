@@ -10,7 +10,7 @@ You should receive a "PONG" response from both servers, indicating that they are
 ## Check Replication Status
 You can check the replication status by using the following command on the slave server:
 ```
-redis-cli info replication
+redis-cli -h <Server_IP> -p <Server_Port> info replication
 ```
 Look for the role field in the output. It should be "slave," and the master_host and master_port fields should contain the correct information about the master.
 
