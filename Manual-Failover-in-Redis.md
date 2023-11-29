@@ -31,4 +31,4 @@ redis-cli -h <original_master_ip> -p <original_master_port>
 INFO replication
 ```
 
-"However, manually promoting or configuring a slave as a master is not considered best practice. Ideally, we seek a method where a slave automatically registers as a master when the original master goes down."
+"However, manually promoting or configuring a slave as a master is not considered best practice. Ideally, we seek a method where a slave can automatically assume the role of a master when the original master goes down. Redis Sentinel is designed for precisely this purpose, facilitating automatic failover in Redis environments"
