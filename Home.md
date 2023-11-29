@@ -25,3 +25,7 @@ In Redis, master-slave replication is a feature that allows you to create copies
 * High Availability: If the master node fails, one of the slaves can be promoted to master, ensuring continuity of service.
 * Load Balancing:    Distribute read operations among multiple slave nodes, reducing the load on the master node.
 * Data Redundancy:   Protect against data loss by having multiple copies of the dataset.
+
+## Problem Statement
+
+We need to set up Redis master-slave replication and ensure the seamless replication of data between them. In the event of the Redis master node going down, the Redis slave should automatically be promoted as the master to maintain uninterrupted service.
