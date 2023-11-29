@@ -11,10 +11,17 @@ redis-cli -h <new_master_ip> -p <new_master_port>
 INFO replication
 ```
 ## Reconfigure the Original Master as a Slave
-Update the configuration of the original master to replicate from the new master
+Assuming you've promoted a slave to the master role, and you want to reconfigure the original master as a slave, To achieve this follow the below steps
+
+1. On the original master node, edit its Redis configuration file (usually located at /path/to/redis.conf), remove or comment out the 'slaveof' then Restart the Redis server using the command:
 ```
-redis-cli -h <original_master_ip> -p <original_master_port>
-SLAVEOF <new_master_ip> <new_master_port>
+sudo systemctl restart redis-server.service
+```
+
+2. On the promoted slave node, edit its Redis configuration file and set the ' slaveof ' directive to the IP address and port of the reconfigured salve:
+Example 
+```
+replicaof <masterip> <masterport>
 ```
 
 ## Verify Replication Status
