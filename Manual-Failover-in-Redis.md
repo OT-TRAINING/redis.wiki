@@ -30,3 +30,5 @@ Check the replication status to ensure that the original master is successfully 
 redis-cli -h <original_master_ip> -p <original_master_port>
 INFO replication
 ```
+
+"However, manually promoting or configuring a slave as a master is not considered best practice. Ideally, we seek a method where a slave automatically registers as a master when the original master goes down."
