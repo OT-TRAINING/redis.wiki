@@ -10,7 +10,7 @@ Sentinel constantly monitors the state of Redis instances, checking for issues l
 When a master node becomes unreachable or experiences a failure, Redis Sentinel can automatically initiate a failover process, promoting a suitable slave to the master role to ensure continuous operation.
 
 ## Quorum-Based Decisions
-* Sentinel uses a quorum-based approach to make decisions. It requires a majority of Sentinel nodes to agree on the state of a Redis deployment before taking actions like promoting a slave.
+* Sentinel uses a quorum-based approach to make decisions. It requires a majority of Sentinel nodes to agree on the state of a Redis deployment before taking actions like promoting a slave or initiating a failover process.
 
 ## How Redis Sentinel Works
 
