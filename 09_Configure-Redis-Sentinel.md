@@ -18,3 +18,18 @@ Run the below command on both servers to monitor the master Redis server.
 ```
 redis-server /etc/redis/sentinel.conf --sentinel
 ```
+
+
+This section shows how to test the failover by stopping the Redis master node manually.
+
+Connect to your master server.
+
+Stop the Redis services on the master server.
+
+## Testing the failover
+This section shows how to test the failover by stopping the Redis master node manually.
+First Connect to your master server, Then Stop the Redis services on the master server
+```
+sudo service redis-server stop
+```
+The Sentinel starts a failover process and promotes a replica to be the new master.
