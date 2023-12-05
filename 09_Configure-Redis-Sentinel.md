@@ -8,10 +8,11 @@ sentinel failover-timeout mymaster 60000
 sentinel parallel-syncs mymaster 1
 ```
 ## **Check the Redis Setup**
+Retrieve information about the replication configuration and status of a Redis server. When you run the below command:
 ```
 info replication
 ```
-Run the command on both servers to monitor the master Redis server.
+
 ## monitor master Redis server
 Run the below command on both servers to monitor the master Redis server.
 ```
