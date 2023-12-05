@@ -7,11 +7,13 @@ sentinel down-after-milliseconds mymaster 30000
 sentinel failover-timeout mymaster 60000
 sentinel parallel-syncs mymaster 1
 ```
-# **Check the Redis Setup**
+## **Check the Redis Setup**
 ```
 info replication
 ```
-## Run the below command on both servers to monitor the master Redis server.
+Run the command on both servers to monitor the master Redis server.
+## monitor master Redis server
+Run the below command on both servers to monitor the master Redis server.
 ```
 redis-server /etc/redis/sentinel.conf --sentinel
 ```
